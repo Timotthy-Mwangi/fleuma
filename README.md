@@ -1,0 +1,2 @@
+# fleuma
+social-event app
